@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-futa-orange: #FF6200;
+  --color-futa-red: #EA2849;
+  --color-futa-green: #00A651;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+.futa-gradient {
+  background: linear-gradient(135deg, #FF6200 0%, #EA2849 100%);
+}
+
+.mobile-container {
+  @apply max-w-md mx-auto min-h-screen bg-white shadow-xl relative flex flex-col;
+}
